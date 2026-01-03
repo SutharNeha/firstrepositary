@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <style>
+    div{
+        border:2px solid mediumpurple;
+        width: 100px;
+        position: relative;
+        animation-name: myAnimation;
+        animation-duration: 3s;
+        animation-iteration-count: infinite;
+        animation-direction:alternate-reverse;
+        }
+    @keyframes myAnimation {
+        /* from{
+            color: aqua
+        }
+        to{
+            color: rgb
+        } */
+         0% {
+            top: 0px;
+            left: 0px
+         }
+         25% {
+            top: 0px;
+            left: 100px;
+         }
+         50% {
+               top: 50px;
+            left: 100px;
+         }
+         75%{
+            top: 50px ;
+            left: 0px;
+         }
+         100% {
+               top: 0px;
+            left: 10px;
+         }
+    }
+   </style>
+    
+</head>
+<body>
+    <div>
+        Hello World
+    </div>
+    
+</body>
+</html>
